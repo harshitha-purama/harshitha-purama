@@ -2,7 +2,7 @@
 
 Biomedical signal processing and machine learning for neurorehabilitation: EEG, MMG, HRV and IMU, from raw signal to validated decoder.
 
-**Incoming MSc Biomedical Engineering, TU Wien (from March 2027)** · AI R&D Engineer, South Korea
+**Incoming MSc Biomedical Engineering, TU Wien (from August 2027)** · AI R&D Engineer, South Korea
 
 **Highlights**
 - Sole-author poster, MIDL 2026: *Frequency-Domain Supervision Reveals Architectural Differences Between CNNs and Transformers in MRI Motion Correction*
